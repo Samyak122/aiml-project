@@ -1,4 +1,4 @@
-const API = location.port === '5000' ? '' : `http://${location.hostname}:5000`;
+const API = '';
 const I18N = {
   en: {
     navHome:'Home',navDetect:'Detect',navHistory:'History',navModel:'Model',navAbout:'About',navSignIn:'Sign in',navRegister:'Register',navSignOut:'Sign out',signOutFailed:'Could not sign out. Please try again.',
