@@ -1,6 +1,7 @@
 flask
 pillow
 requests
+numpy
 torch
 torchvision
-# plus whatever predict_crop.py needs (e.g. tensorflow or torch)
+gunicorn
