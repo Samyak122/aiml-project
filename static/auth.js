@@ -1,4 +1,4 @@
-const API = location.port === '5000' ? '' : `http://${location.hostname}:5000`;
+const API = '';
 const COPY = {
   en: {
     loginTitle:'Sign in | CropGuard',registerPageTitle:'Create account | CropGuard',
