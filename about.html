@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <title data-i18n="pageAboutTitle">About: CropGuard</title>
+</head>
+<body>
+  <section>
+    <div class="wrap">
+      <h2 data-i18n="aboutHeading">About CropGuard</h2>
+      <p class="lead" data-i18n="aboutLead">CropGuard checks the crop before it checks the disease, so only supported crops reach the disease classifier.</p>
+      <p><span class="tag" data-i18n="cropSoybean">Soybean</span>, <span class="tag" data-i18n="cropCorn">Corn (maize)</span>, <span class="tag" data-i18n="cropGrape">Grape</span>, <span class="tag" data-i18n="cropTomato">Tomato</span>, <span class="tag" data-i18n="cropPotato">Potato</span>, <span class="tag" data-i18n="cropPepper">Bell pepper</span>, <span class="tag" data-i18n="cropStrawberry">Strawberry</span></p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <h2 data-i18n="helpHeading">Find help near you</h2>
+      <p class="lead" data-i18n="helpLead">Search for a Krishi Vigyan Kendra, agriculture shop or soil testing lab on Google Maps.</p>
+      <div class="maptools">
+        <select id="mq" aria-label="What to find" data-i18n-aria-label="whatToFind">
+          <option value="Krishi Vigyan Kendra" data-i18n="mapKvk">Krishi Vigyan Kendra</option>
+          <option value="agriculture input shop" data-i18n="mapAgriShop">agriculture input shop</option>
+          <option value="soil testing laboratory" data-i18n="mapSoilLab">soil testing laboratory</option>
+          <option value="agriculture office" data-i18n="mapAgriOffice">agriculture office</option>
+        </select>
+        <input id="mp" placeholder="Village, city or pin code" aria-label="Place" data-i18n-placeholder="placePlaceholder" data-i18n-aria-label="placeLabel">
+        <button class="btn" id="msearch" type="button" data-i18n="search">Search</button>
+        <button class="btn blue" id="mloc" type="button" data-i18n="useLocation">Use my location</button>
+      </div>
+      <p id="mst" aria-live="polite" style="color:var(--muted);min-height:1.6em"></p>
+      <iframe id="mapf" title="Google Map" data-i18n-title="googleMapTitle" loading="lazy" allow="geolocation" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Krishi+Vigyan+Kendra+Maharashtra&amp;output=embed"></iframe>
+      <p style="margin-top:10px"><a id="mlink" href="https://www.google.com/maps?q=Krishi+Vigyan+Kendra+Maharashtra" target="_blank" rel="noopener" data-i18n="openMaps">Open in Google Maps</a></p>
+    </div>
+  </section>
+  <section class="tint">
+    <div class="wrap" style="max-width:560px">
+      <h2 data-i18n="contactHeading">Contact</h2>
+      <form id="contact-form">
+        <label for="n" data-i18n="nameLabel">Name</label>
+        <input id="n" required>
+        <label for="m" data-i18n="messageLabel">Message</label>
+        <textarea id="m" rows="4" required></textarea>
+        <button class="btn" type="submit" data-i18n="sendMessage">Send message</button>
+      </form>
+    </div>
+  </section>
+  <script src="static/app.js"></script>
+</body>
+</html>

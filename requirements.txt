@@ -1,0 +1,6 @@
+flask
+pillow
+requests
+torch
+torchvision
+# plus whatever predict_crop.py needs (e.g. tensorflow or torch)

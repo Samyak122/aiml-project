@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <title data-i18n="pageDetectTitle">Detect: CropGuard</title>
+</head>
+<body>
+  <section>
+    <div class="wrap">
+      <h2 data-i18n="detectHeading">Detect a disease</h2>
+      <p class="lead" data-i18n="detectLead">Take a clear, close photo of one leaf. JPG, PNG or WebP, up to 10 MB.</p>
+      <div class="two">
+        <div>
+          <div class="drop" id="drop" tabindex="0">
+            <div><b data-i18n="dropPhoto">Drop a leaf photo here</b><br><span data-i18n="orChooseFile">or click to choose a file</span></div>
+          </div>
+          <input type="file" id="file" accept="image/jpeg,image/png,image/webp" hidden>
+          <div class="camera-panel">
+            <div class="camera-view" id="camera-view" hidden>
+              <video id="camera-preview" autoplay playsinline muted></video>
+            </div>
+            <div class="camera-actions">
+              <button class="btn blue" id="camera-start" type="button" data-i18n="cameraUse">Use camera</button>
+              <button class="btn" id="camera-capture" type="button" hidden data-i18n="cameraCapture">Capture photo</button>
+              <button class="btn alt" id="camera-stop" type="button" hidden data-i18n="cameraStop">Stop camera</button>
+            </div>
+            <p class="camera-status" id="camera-status" role="status" aria-live="polite"></p>
+            <p class="weather-privacy" data-i18n="weatherPrivacy">When the camera starts, CropGuard asks for location permission and sends coordinates to Open-Meteo to retrieve local weather. Weather is context only and does not change the image diagnosis.</p>
+            <p class="weather-status" id="weather-status" role="status" aria-live="polite"></p>
+          </div>
+          <p style="margin-top:14px"><button class="btn" id="go" disabled data-i18n="analysePhoto">Analyse photo</button></p>
+        </div>
+        <div id="out"><div class="res" data-i18n="resultWaiting">Your result will appear here.</div></div>
+      </div>
+    </div>
+  </section>
+  <script src="static/app.js"></script>
+</body>
+</html>

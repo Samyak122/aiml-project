@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <title data-i18n="pageModelTitle">Model: CropGuard</title>
+</head>
+<body>
+  <section class="model-hero">
+    <div class="wrap model-hero-layout">
+      <div class="model-hero-copy">
+        <p class="model-eyebrow" data-i18n="modelPageEyebrow">Inside CropGuard</p>
+        <h1 data-i18n="modelPageTitle">Two checks. One clearer diagnosis.</h1>
+        <p data-i18n="modelPageIntro">CropGuard confirms the crop before screening for disease, so unsupported or unfamiliar leaves are stopped early.</p>
+      </div>
+      <div class="model-flow" role="group" data-i18n-aria-label="modelFlowLabel">
+        <p class="model-flow-title" data-i18n="modelFlowLabel">THE IMAGE JOURNEY</p>
+        <div class="model-flow-step">
+          <span class="model-flow-icon">01</span>
+          <div><strong data-i18n="modelFlowPhoto">Leaf photo</strong><small data-i18n="modelFlowPhotoText">One clear, close image</small></div>
+        </div>
+        <div class="model-flow-link" aria-hidden="true"></div>
+        <div class="model-flow-step">
+          <span class="model-flow-icon">02</span>
+          <div><strong data-i18n="modelFlowCrop">Crop check</strong><small data-i18n="modelFlowCropText">MobileNetV2 · 7 crops</small></div>
+        </div>
+        <div class="model-flow-link" aria-hidden="true"></div>
+        <div class="model-flow-step">
+          <span class="model-flow-icon">03</span>
+          <div><strong data-i18n="modelFlowDisease">Disease screen</strong><small data-i18n="modelFlowDiseaseText">ResNet18 · 29 classes</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="model-architecture">
+    <div class="wrap model-wrap">
+      <div class="model-section-heading">
+        <span class="model-section-kicker" data-i18n="modelArchitectureKicker">THE TWO-STAGE PIPELINE</span>
+        <h2 data-i18n="modelArchitectureTitle">Each model has one focused job.</h2>
+        <p class="lead" data-i18n="modelArchitectureLead">The disease model only runs after the crop check accepts the photo.</p>
+      </div>
+      <div class="model-card-grid">
+        <article class="model-card model-card-crop">
+          <div class="model-card-top">
+            <span class="model-card-number">01</span>
+            <span class="model-card-tag" data-i18n="modelCropTag">Crop recognition</span>
+          </div>
+          <h3 data-i18n="modelCropTitle">First, confirm the plant.</h3>
+          <p data-i18n="modelCropCopy">MobileNetV2 extracts visual features and identifies one of CropGuard's seven supported crops.</p>
+          <div class="model-fact-grid">
+            <div><span data-i18n="modelArchitectureLabel">Architecture</span><strong>MobileNetV2</strong></div>
+            <div><span data-i18n="modelCropCountLabel">Crop classes</span><strong>07</strong></div>
+          </div>
+          <div class="model-card-note">
+            <strong data-i18n="modelCropGateTitle">A built-in rejection gate</strong>
+            <p data-i18n="modelCropGateCopy">Low confidence or unusual image features return “Unknown”. Disease screening is skipped for rejected photos.</p>
+          </div>
+        </article>
+        <article class="model-card model-card-disease">
+          <div class="model-card-top">
+            <span class="model-card-number">02</span>
+            <span class="model-card-tag" data-i18n="modelDiseaseTag">Disease screening</span>
+          </div>
+          <h3 data-i18n="modelDiseaseTitle">Then, check the leaf.</h3>
+          <p data-i18n="modelDiseaseCopy">ResNet18 screens for disease or healthy-leaf classes, comparing only the labels for the crop identified in stage one.</p>
+          <div class="model-fact-grid">
+            <div><span data-i18n="modelArchitectureLabel">Architecture</span><strong>ResNet18</strong></div>
+            <div><span data-i18n="modelDiseaseCountLabel">Disease / healthy classes</span><strong>29</strong></div>
+          </div>
+          <div class="model-card-note">
+            <strong data-i18n="modelResultTitle">A crop-specific result</strong>
+            <p data-i18n="modelResultCopy">The result includes confidence and alternative predictions to help guide a closer field check.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="model-crops">
+    <div class="wrap model-wrap model-crops-layout">
+      <div>
+        <span class="model-section-kicker" data-i18n="modelSupportedKicker">BUILT FOR THESE CROPS</span>
+        <h2 data-i18n="modelSupportedTitle">Seven crops. One careful first check.</h2>
+        <p class="lead" data-i18n="modelSupportedLead">CropGuard only proceeds to disease screening when the photo matches one of these supported crops.</p>
+      </div>
+      <div class="model-crop-list" aria-label="Supported crops" data-i18n-aria-label="supportedCropsTitle">
+        <span class="model-crop-chip" data-i18n="cropSoybean">Soybean</span>
+        <span class="model-crop-chip" data-i18n="cropCorn">Corn (maize)</span>
+        <span class="model-crop-chip" data-i18n="cropGrape">Grape</span>
+        <span class="model-crop-chip" data-i18n="cropTomato">Tomato</span>
+        <span class="model-crop-chip" data-i18n="cropPotato">Potato</span>
+        <span class="model-crop-chip" data-i18n="cropPepper">Bell pepper</span>
+        <span class="model-crop-chip" data-i18n="cropStrawberry">Strawberry</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="model-trust">
+    <div class="wrap model-wrap model-trust-card">
+      <div class="model-trust-mark" aria-hidden="true">i</div>
+      <div>
+        <h2 data-i18n="modelTrustTitle">A helpful screening tool—not a final diagnosis.</h2>
+        <p data-i18n="modelTrustCopy">Lighting, blur, leaf age and field conditions can affect image results. Use one clear photo of a single leaf, and confirm suspected disease with a local agricultural expert before treatment.</p>
+      </div>
+      <a class="btn" href="detect.html" data-i18n="modelTryButton">Try a leaf scan</a>
+    </div>
+  </section>
+  <script src="static/app.js"></script>
+</body>
+</html>

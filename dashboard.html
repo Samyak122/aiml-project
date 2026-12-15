@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <title data-i18n="pageHistoryTitle">History: CropGuard</title>
+</head>
+<body>
+  <section>
+    <div class="wrap">
+      <h2 data-i18n="historyHeading">Scan history</h2>
+      <p class="lead" data-i18n="historyLead">Saved in this browser only.</p>
+      <div class="grid" style="margin-bottom:28px">
+        <div class="card"><div class="stat" id="n-total">0</div><p data-i18n="totalScans">Total scans</p></div>
+        <div class="card"><div class="stat" id="n-ok">0</div><p data-i18n="analysed">Analysed</p></div>
+        <div class="card"><div class="stat" id="n-rej" style="color:var(--blue)">0</div><p data-i18n="rejectedUnknown">Rejected as Unknown</p></div>
+      </div>
+      <div style="overflow-x:auto">
+        <table>
+          <thead><tr>
+            <th data-i18n="time">Time</th><th data-i18n="file">File</th><th data-i18n="crop">Crop</th><th data-i18n="disease">Disease</th><th data-i18n="outcome">Outcome</th>
+          </tr></thead>
+          <tbody id="hist"></tbody>
+        </table>
+      </div>
+      <p style="margin-top:18px"><button class="btn alt" id="clear" data-i18n="clearHistory">Clear history</button></p>
+    </div>
+  </section>
+  <script src="static/app.js"></script>
+</body>
+</html>

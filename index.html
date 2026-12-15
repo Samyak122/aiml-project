@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <title data-i18n="pageHomeTitle">CropGuard: crop and disease detection</title>
+</head>
+<body>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1 data-i18n="heroTitle">Know your crop.&#10;Spot disease early.</h1>
+        <a class="btn" href="detect.html" data-i18n="detectDisease">Detect disease</a>
+        <a class="btn alt" href="model.html" data-i18n="testResults">See test results</a>
+      </div>
+      <div class="scan" aria-label="Sample leaf scan" data-i18n-aria-label="sampleScan">
+        <div class="shot">
+          <img src="static/leaf.jpg" alt="Tomato leaf with early blight spots" data-i18n-alt="sampleLeafAlt" onerror="this.style.display='none'">
+          <svg viewBox="0 0 400 234" aria-hidden="true"><g fill="none" stroke="#2b7fbf" stroke-width="5" stroke-linecap="round"><path d="M30 64V28H66"/><path d="M334 28H370V64"/><path d="M30 170V206H66"/><path d="M370 170V206H334"/></g></svg>
+        </div>
+        <span class="chip c1" data-i18n="sampleCrop">Crop: Tomato</span>
+        <span class="chip c2" data-i18n="sampleDisease">Disease: Early blight</span>
+        <span class="chip c3" data-i18n="unknownGate">Unknown crops stop before the disease check</span>
+        <small class="sample" data-i18n="sampleLabel">Sample scan</small>
+      </div>
+    </div>
+  </div>
+  <section class="tint">
+    <div class="wrap">
+      <h2 data-i18n="supportedCropsTitle">Supported crops</h2>
+      <div class="crop-gallery">
+        <button class="crop-card" type="button" data-crop="soybean" aria-haspopup="dialog">
+          <img src="static/crops/soybean.jpg" alt="Soybean plants" loading="lazy">
+          <h3 data-i18n="cropSoybean">Soybean</h3>
+        </button>
+        <button class="crop-card" type="button" data-crop="corn" aria-haspopup="dialog">
+          <img src="static/crops/corn.jpg" alt="Corn maize plants" loading="lazy">
+          <h3 data-i18n="cropCorn">Corn (maize)</h3>
+        </button>
+        <button class="crop-card" type="button" data-crop="grape" aria-haspopup="dialog">
+          <img src="static/crops/grape.jpg" alt="Grape vines" loading="lazy">
+          <h3 data-i18n="cropGrape">Grape</h3>
+        </button>
+        <button class="crop-card" type="button" data-crop="tomato" aria-haspopup="dialog">
+          <img src="static/crops/tomato.jpg" alt="Tomato plants" loading="lazy">
+          <h3 data-i18n="cropTomato">Tomato</h3>
+        </button>
+        <button class="crop-card" type="button" data-crop="potato" aria-haspopup="dialog">
+          <img src="static/crops/potato.jpg" alt="Potato plants" loading="lazy">
+          <h3 data-i18n="cropPotato">Potato</h3>
+        </button>
+        <button class="crop-card" type="button" data-crop="pepper" aria-haspopup="dialog">
+          <img src="static/crops/pepper.jpg" alt="Bell pepper plants" loading="lazy">
+          <h3 data-i18n="cropPepper">Bell pepper</h3>
+        </button>
+        <button class="crop-card" type="button" data-crop="strawberry" aria-haspopup="dialog">
+          <img src="static/crops/strawberry.jpg" alt="Strawberry plants" loading="lazy">
+          <h3 data-i18n="cropStrawberry">Strawberry</h3>
+        </button>
+      </div>
+      <a class="btn blue" href="about.html" data-i18n="aboutProject">About the project</a>
+    </div>
+  </section>
+  <div class="crop-modal" id="crop-modal" hidden>
+    <div class="crop-modal-backdrop" data-close-crop></div>
+    <section class="crop-dialog" role="dialog" aria-modal="true" aria-labelledby="crop-dialog-title">
+      <button class="crop-dialog-close" type="button" data-close-crop aria-label="Close">&times;</button>
+      <img id="crop-dialog-image" src="" alt="">
+      <div class="crop-dialog-copy">
+        <span class="crop-dialog-kicker">Supported crop</span>
+        <h2 id="crop-dialog-title"></h2>
+        <p id="crop-dialog-description"></p>
+        <div class="crop-detail-grid">
+          <div><strong>Growing season</strong><span id="crop-dialog-season"></span></div>
+          <div><strong>Common risks</strong><span id="crop-dialog-risks"></span></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="static/app.js"></script>
+</body>
+</html>

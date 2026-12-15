@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <title>Create account | CropGuard</title>
+</head>
+<body data-auth-page="register">
+  <main class="auth-shell">
+    <section class="auth-card">
+      <div class="auth-controls">
+        <select id="auth-language" aria-label="Language">
+          <option value="en">English</option>
+          <option value="mr">मराठी</option>
+        </select>
+        <button id="auth-theme" type="button">Night mode</button>
+      </div>
+      <a class="brand" href="index.html">Crop<b>Guard</b></a>
+      <h1 data-auth-i18n="registerTitle">Create your account</h1>
+      <p data-auth-i18n="registerLead">Enter your details to create a CropGuard account.</p>
+      <form id="register-form">
+        <label>
+          <span data-auth-i18n="nameLabel">Full name</span>
+          <input id="register-name" type="text" autocomplete="name" maxlength="80" required>
+        </label>
+        <label>
+          <span data-auth-i18n="birthDateLabel">Date of birth</span>
+          <input id="register-birth-date" type="date" autocomplete="bday" required>
+        </label>
+        <label>
+          <span data-auth-i18n="mobileLabel">Mobile number</span>
+          <input id="register-mobile" type="tel" autocomplete="tel" inputmode="tel" maxlength="16" required>
+        </label>
+        <label>
+          <span data-auth-i18n="passwordLabel">Password</span>
+          <input id="register-password" type="password" autocomplete="new-password" minlength="12" maxlength="128" required>
+        </label>
+        <button class="btn" type="submit" data-auth-i18n="createAccount">Create account</button>
+      </form>
+      <p id="auth-message" role="status" aria-live="polite"></p>
+      <p data-auth-i18n="privacyNotice">CropGuard does not ask for or store Aadhaar numbers. Your mobile number is used for account access.</p>
+      <p><span data-auth-i18n="haveAccount">Already registered?</span> <a id="login-link" href="login.html" data-auth-i18n="signInLink">Sign in</a></p>
+      <p><a href="index.html" data-auth-i18n="homeLink">Back to home</a></p>
+    </section>
+  </main>
+  <script src="static/auth.js"></script>
+</body>
+</html>

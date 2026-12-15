@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+  <title>Sign in | CropGuard</title>
+</head>
+<body data-auth-page="login">
+  <main class="auth-shell">
+    <section class="auth-card">
+      <div class="auth-controls">
+        <select id="auth-language" aria-label="Language">
+          <option value="en">English</option>
+          <option value="mr">मराठी</option>
+        </select>
+        <button id="auth-theme" type="button">Night mode</button>
+      </div>
+      <a class="brand" href="index.html">Crop<b>Guard</b></a>
+      <h1 data-auth-i18n="signInTitle">Sign in</h1>
+      <p data-auth-i18n="signInLead">Sign in to use CropGuard tools and view your scan history.</p>
+      <form id="login-form">
+        <label>
+          <span data-auth-i18n="mobileLabel">Mobile number</span>
+          <input id="login-mobile" type="tel" autocomplete="tel" inputmode="tel" maxlength="16" required>
+        </label>
+        <label>
+          <span data-auth-i18n="passwordLabel">Password</span>
+          <input id="login-password" type="password" autocomplete="current-password" required>
+        </label>
+        <button class="btn" type="submit" data-auth-i18n="signInButton">Sign in</button>
+      </form>
+      <p id="auth-message" role="status" aria-live="polite"></p>
+      <p><span data-auth-i18n="noAccount">New to CropGuard?</span> <a id="register-link" href="register.html" data-auth-i18n="registerLink">Create an account</a></p>
+      <p data-auth-i18n="privacyNotice">CropGuard does not ask for or store Aadhaar numbers. Your mobile number is used for account access.</p>
+      <p><a href="index.html" data-auth-i18n="homeLink">Back to home</a></p>
+    </section>
+  </main>
+  <script src="static/auth.js"></script>
+</body>
+</html>
